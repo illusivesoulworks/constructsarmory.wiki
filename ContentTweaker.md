@@ -37,6 +37,24 @@ myMat.addTrimMaterialStats(float durability);
 myMat.removeTrimMaterialStats();
 ```
 
+# Armor Trait Representation
+An Armor Trait Representation represents a Construct's Armory Trait.
+You can get such an object either from the Armor Trait Builder or from the Armor Trait Bracket Handler.
+Use this package instead of `mods.contenttweaker.tconstruct.Trait`
+
+## Importing the class
+Instead of the original package, please import the following:
+
+`mods.contenttweaker.conarm.ArmorTrait`
+
+# Armor Trait Bracket Handler
+Use this bracket handler instead of the original only when handling traits built for armor.
+```
+<conarmtrait:identifier>
+
+<conarmtrait:cactus>
+```
+
 # Armor Trait Builder
 Use this package instead of `mods.contenttweaker.tconstruct.TraitBuilder` to make traits for Construct's Armory armor!
 
@@ -238,6 +256,60 @@ Parameters:
 Created using:
 ```
 myTrait.onArmorChange = function(trait, armor, player, index) {
+    //CODE
+};
+```
+### onArmorDamaged
+Called when the armor gets damaged by any means.
+Parameters:
+* A Trait Representation representing the current used `trait`
+* An IItemStack representing the worn `armor`
+* An IDamageSource representing the `damageSource`
+* An integer representing the original `amount`
+* An integer representing the `newAmount`
+* An IPlayer representing the `player`
+* An integer representing the armor slot `index`
+
+**Returns an integer** representing the new damage amount. Otherwise, returns `newAmount`.
+
+Created using:
+```
+myTrait.onArmorDamaged = function(trait, armor, damageSource, amount, newAmount, player, index) {
+    //CODE
+};
+```
+
+### onArmorHealed
+Called when the armor gets healed by any means.
+Parameters:
+* A Trait Representation representing the current used `trait`
+* An IItemStack representing the worn `armor`
+* An IDamageSource representing the `healSource`
+* An integer representing the original `amount`
+* An integer representing the `newAmount`
+* An IPlayer representing the `player`
+* An integer representing the armor slot `index`
+
+**Returns an integer** representing the new heal amount. Otherwise, returns `newAmount`.
+
+Created using:
+```
+myTrait.onArmorHealed = function(trait, armor, healSource, amount, newAmount, player, index) {
+    //CODE
+};
+```
+
+### getAbilityLevel
+Called when a function needs to know the ability level of the trait on the armor piece.
+Parameters:
+* A Trait Representation representing the current used `trait`
+* A ModifierNBT representing the `data`
+
+**Returns an integer** representing the ability level. Otherwise, returns 1.
+
+Created using:
+```
+myTrait.getAbilityLevel = function(trait, data) {
     //CODE
 };
 ```
