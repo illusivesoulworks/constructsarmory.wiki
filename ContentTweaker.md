@@ -74,7 +74,52 @@ Instead of the original method, please use the following:
 val myTrait = mods.contenttweaker.conarm.ArmorTraitBuilder.create("kindlich_test");
 ```
 
+## Calculated Properties
+### CanApplyTogether
+```
+myTrait.canApplyTogetherTrait = function(ArmorTraitRepresentation thisTrait, String otherTrait){....};
+myTrait.canApplyTogetherEnchantment = function(ArmorTraitRepresentation thisTrait, IEnchantmentDefinition enchant){....};
+```
+### ExtraInfo
+`myTrait.extraInfo = function(ArmorTraitRepresentation thisTrait, IItemStack item, IData tag){....};`
+
 ## Adding Functionality
+
+### onUpdate
+Called each tick by the armor when loaded (that means in the player’s inventory).
+Parameters:
+* A Trait Representation representing the currently used `trait`
+* An IItemStack representing the `armor`
+* An IWorld representing the `world`
+* An IEntity representing the `owner`
+* An int representing the `itemSlot`
+* A boolean that describes if the armor currently `isSelected`
+
+**Returns nothing.**
+
+Created using:
+```
+myTrait.onUpdate = function(trait, armor, world, owner, itemSlot, isSelected) {
+    //CODE
+};
+```
+
+### onArmorRepair
+Called before the armor is getting repaired with its repair material.
+Not to be confused with onArmorHealed which is called afterwards.
+Will be called multiple times if multiple items are used at once.
+
+Parameters:
+* A Trait Representation representing the currently used `trait`.
+* An IItemStack representing the `armor` to be repaired
+* An int representing the `amount` of durability to be increased.
+
+**Returns nothing.**
+
+Created using:
+myTrait.onArmorRepair = function(trait, armor, amount) {
+    //CODE
+};
 
 ### onArmorTick
 Called each tick when wearing the armor.
