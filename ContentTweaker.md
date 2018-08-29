@@ -288,8 +288,8 @@ myTrait.onAbility = function(trait, level, world, player) {
 };
 ```
 
-### onArmorChange
-Called when the player changes worn armor.
+### onArmorEquip
+Called when the player equips the armor.
 Parameters:
 * A Trait Representation representing the current used `trait`
 * An IItemStack representing the worn `armor`
@@ -300,7 +300,23 @@ Parameters:
 
 Created using:
 ```
-myTrait.onArmorChange = function(trait, armor, player, index) {
+myTrait.onArmorEquip = function(trait, armor, player, index) {
+    //CODE
+};
+```
+### onArmorRemove
+Called when the player removes the armor.
+Parameters:
+* A Trait Representation representing the current used `trait`
+* An IItemStack representing the worn `armor`
+* An IPlayer representing the `player`
+* An integer representing the armor slot `index`
+
+**Returns nothing.**
+
+Created using:
+```
+myTrait.onArmorRemove = function(trait, armor, player, index) {
     //CODE
 };
 ```
