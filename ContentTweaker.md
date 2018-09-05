@@ -5,6 +5,8 @@ Use this package instead of `mods.contenttweaker.tconstruct.MaterialBuilder` to 
 
 Please prime yourself with the original [Material Builder](https://crafttweaker.readthedocs.io/en/latest/#Mods/ContentTweaker/Tinkers_Construct/MaterialBuilder/) documentation, as this documentation will assume familiarity and will only address the differences in usage.
 
+**NOTE**: This does not "extend" itself from the original MaterialBuilder. It simply shares the same code and builds additional functionality on top of that.
+
 ## Importing the class
 Instead of the original package, please import the following:
 
