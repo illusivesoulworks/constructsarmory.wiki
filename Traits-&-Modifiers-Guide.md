@@ -54,7 +54,7 @@
 
 **Petravidity**: If any block made of rock material is within a 3x3 square, increases armor piece effectiveness by 20% and a 10% to repair armor durability by 3 when taking damage.
 
-**Prideful**: If damage was received in the last 5 seconds, increases armor piece effectiveness by 10% and damages armor for 3 durability.
+**Prideful**: If damage was received in the last 2 seconds, increases armor piece effectiveness by 10% and damages armor for 3 durability.
 
 **Rough**: Damages attackers per armor piece based on durability. Lower durability means higher damage.
 
