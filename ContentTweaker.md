@@ -51,6 +51,7 @@ Instead of the original package, please import the following:
 
 # Armor Trait Bracket Handler
 Use this bracket handler instead of the original only when handling traits built for armor.
+**Please note that all armor identifiers are appended with "_armor" as a suffix**
 ```
 <conarmtrait:identifier>
 
@@ -75,6 +76,7 @@ Instead of the original method, please use the following:
 //create(String identifier);
 val myTrait = mods.contenttweaker.conarm.ArmorTraitBuilder.create("kindlich_test");
 ```
+**Please note that all armor identifiers are appended with "_armor" as a suffix. This happens automatically, so when building a trait please leave this out of the identifier but keep it in mind when trying to retrieve it again later.**
 
 ## Calculated Properties
 ### CanApplyTogether
