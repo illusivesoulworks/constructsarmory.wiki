@@ -51,7 +51,7 @@ Instead of the original package, please import the following:
 
 # Armor Trait Bracket Handler
 Use this bracket handler instead of the original only when handling traits built for armor.
-**Please note that all armor identifiers are appended with "_armor" as a suffix**
+**Please note that all armor identifiers are appended with "_armor" as a suffix.**
 ```
 <conarmtrait:identifier>
 
