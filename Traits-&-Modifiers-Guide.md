@@ -80,44 +80,44 @@
 
 # Modifiers
 
-**Amphibious**: Extends underwater breathing time by storing a tank of reserve air. Stores up to 1 minute worth of air. Instantly restores the tank to full when not underwater.
+**Amphibious** (Glass-Prismarine Crystals-Glass): Extends underwater breathing time by storing a tank of reserve air. Stores up to 1 minute worth of air. Instantly restores the tank to full when not underwater.
 
-**Concealed**: Disables rendering of the armor piece.
+**Concealed** (Invisible Ink): Disables rendering of the armor piece.
 
-**Dexterous**: Increases attack speed by 15%.
+**Dexterous** (Gauntlet of Dexterity): Increases attack speed by 15%.
 
-**Diamond**: Increases armor piece defense by 4 and toughness by 2.
+**Diamond** (Diamond): Increases armor piece defense by 4 and toughness by 2.
 
-**Emerald**: Increases armor piece durability by 50% of base durability. Increases toughness to 2 if it's below that.
+**Emerald** (Emerald): Increases armor piece durability by 50% of base durability. Increases toughness to 2 if it's below that.
 
-**Embossment**: It's just the Tinkers' feature, nothing new here.
+**Embossment** (Armor Part-Green Slime Crystal-Blue Slime Crystal-Magma Slime Crystal-Gold Block): It's just the Tinkers' feature, nothing new here.
 
-**Frost Walker**: Freezes water underneath the wearer. Radius increases by level. Additionally, protects from hot floor damage at the cost of 3 armor durability. With level 2, will also freeze lava. 
+**Frost Walker** (Frosty Soles): Freezes water underneath the wearer. Radius increases by level. Additionally, protects from hot floor damage at the cost of 3 armor durability. With level 2, will also freeze lava. 
 
-**Glowing**: At the cost of 1 armor durability, will place a glowing piece of dust on the ground in areas of light level below 8.
+**Glowing** (Glowstone Dust-Eye of the Ender-Glowstone Dust): At the cost of 1 armor durability, will place a glowing piece of dust on the ground in areas of light level below 8.
 
-**High Stride**: Increases step height by {1 * level of High Stride}.
+**High Stride** (Piston-Piston): Increases step height by {1 * level of High Stride}.
 
-**Mending**: Stores collected XP orbs into a reserve, then uses 1 XP per 30 seconds to repair the armor piece. Maximum capacity and durability repaired per XP increases with level. 
+**Mending** (Mending Moss): Stores collected XP orbs into a reserve, then uses 1 XP per 30 seconds to repair the armor piece. Maximum capacity and durability repaired per XP increases with level. 
 
-**Parasitic**: Repairs armor durability by 1 every 5 seconds at the cost of increasing player exhaustion.
+**Parasitic** (Necrotic Bone): Repairs armor durability by 1 every 5 seconds at the cost of increasing player exhaustion.
 
-**Polished**: Raises the toughness level of an armor to the toughness level of the material used in polishing.
+**Polished** (Polishing Kit-Sand): Raises the toughness level of an armor to the toughness level of the material used in polishing.
 
-**Powerful**: Increases attack damage by 15%.
+**Powerful** (Gauntlet of Power): Increases attack damage by 15%.
 
-**Reinforced**: Has a {20% * level of Reinforced} chance of not taking armor durability damage.
+**Reinforced** (Reinforcement): Has a {20% * level of Reinforced} chance of not taking armor durability damage.
 
-**Resistant**: Reduces all damage except void and starvation damage by {2% * level per armor piece}.
+**Resistant** (Resistance): Reduces all damage except void and starvation damage by {2% * level per armor piece}.
 
-**Resistant {Blast, Fire, Projectile}**: Reduces the respective damage by {4% * level per armor piece}.
+**Resistant {Blast, Fire, Projectile}** (Blast Resistance, Fire Resistance, Projectile Resistance): Reduces the respective damage by {4% * level per armor piece}.
 
-**Shulkerweight**: Increases jump velocity by {0.4 * percentage of modifier level per armor piece}.
+**Shulkerweight** (Popped Chorus Fruit): Increases jump velocity by {0.4 * percentage of modifier level per armor piece}.
 
-**Soulbound**: Saves the armor piece upon death.
+**Soulbound** (Nether Star): Saves the armor piece upon death.
 
-**Speedy**: Increases movement speed by {5% * percentage of modifier level per armor piece}.
+**Speedy** (Redstone): Increases movement speed by {5% * percentage of modifier level per armor piece}.
 
-**Sticky**: Melee attackers will receive the slowness effect with power {number of armor pieces} and duration {5 per armor piece} seconds.
+**Sticky** (Cobweb): Melee attackers will receive the slowness effect with power {number of armor pieces} and duration {5 per armor piece} seconds.
 
-**Telekinetic**: Increases reach distance by 2 blocks.
+**Telekinetic** (Gauntlet of Far Reach): Increases reach distance by 2 blocks.
